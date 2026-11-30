@@ -302,6 +302,32 @@
             margin-left: 8px;
         }
 
+        /* CREATE ACCOUNT BUTTON */
+        .create-account-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            width: 100%;
+            min-height: 49px;
+            margin-top: 13px;
+            border: 1px solid #35527a;
+            border-radius: 9px;
+            background: #14243b;
+            color: #8bbaff;
+            font-size: 12px;
+            font-weight: 800;
+            text-decoration: none;
+            transition: .2s;
+        }
+
+        .create-account-button:hover {
+            background: #1a3457;
+            border-color: #3984ff;
+            color: #ffffff;
+            transform: translateY(-1px);
+        }
+
         .security-note {
             display: flex;
             align-items: center;
@@ -506,6 +532,11 @@
             </button>
 
         </form>
+
+        <a href="{{ route('register') }}" class="create-account-button">
+            Create Account
+            <i class="fas fa-user-plus"></i>
+        </a>
 
         <div class="security-note">
             <i class="fas fa-shield-halved"></i>
